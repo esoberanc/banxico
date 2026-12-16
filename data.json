@@ -1,7 +1,7 @@
 {
-  "fecha": "14/12/2026",
-  "usd": 19.8735,
-  "eur": 21.3749,
+  "fecha": "15/12/2026",
+  "usd": 19.8737,
+  "eur": 21.3275,
   "prev": {
     "usd": 19.7268,
     "eur": 21.516,
@@ -11,27 +11,27 @@
     {
       "k": "OBJETIVO",
       "v": 6.25,
-      "fecha": "15/12/2026"
+      "fecha": "16/12/2026"
     },
     {
       "k": "CETES 28",
-      "v": 6.2,
-      "fecha": "08/12/2026"
+      "v": 6.21,
+      "fecha": "15/12/2026"
     },
     {
       "k": "TIIE 91",
       "v": 6.5492,
-      "fecha": "15/12/2026"
+      "fecha": "16/12/2026"
     }
   ],
   "subtitulos": [
-    "Estos son los indicadores de Banco de México al 14/12/2026.",
-    "El dólar FIX se ubicó en $19.8735 pesos. Son 0.1467 pesos más que al cierre de noviembre.",
-    "El euro cotizó en $21.3749 pesos. Son 0.1411 pesos menos que al cierre de noviembre.",
-    "La tasa objetivo está en 6.25 %; CETES a 28 días en 6.20 % y la TIIE a 91 días en 6.55 %.",
+    "Estos son los indicadores de Banco de México al 15/12/2026.",
+    "El dólar FIX se ubicó en $19.8737 pesos. Son 0.1469 pesos más que al cierre de noviembre.",
+    "El euro cotizó en $21.3275 pesos. Son 0.1885 pesos menos que al cierre de noviembre.",
+    "La tasa objetivo está en 6.25 %; CETES a 28 días en 6.21 % y la TIIE a 91 días en 6.55 %.",
     "Resumen del día. Fuente: Banxico, Sistema de Información Económica."
   ],
   "origen_subtitulos": "plantilla",
   "fuente": "Fuente: Banco de México, SIE (www.banxico.org.mx). Información de carácter informativo; no constituye recomendación de inversión.",
-  "generado": "2026-12-15T14:42:12Z"
+  "generado": "2026-12-16T08:56:42Z"
 }
