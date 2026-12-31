@@ -1,7 +1,7 @@
 {
-  "fecha": "29/12/2026",
-  "usd": 19.8885,
-  "eur": 21.2379,
+  "fecha": "30/12/2026",
+  "usd": 20.0067,
+  "eur": 21.2191,
   "prev": {
     "usd": 19.7268,
     "eur": 21.516,
@@ -11,7 +11,7 @@
     {
       "k": "OBJETIVO",
       "v": 6.25,
-      "fecha": "30/12/2026"
+      "fecha": "31/12/2026"
     },
     {
       "k": "CETES 28",
@@ -21,17 +21,17 @@
     {
       "k": "TIIE 91",
       "v": 6.6407,
-      "fecha": "30/12/2026"
+      "fecha": "31/12/2026"
     }
   ],
   "subtitulos": [
-    "Estos son los indicadores de Banco de México al 29/12/2026.",
-    "El dólar FIX se ubicó en $19.8885 pesos. Son 0.1617 pesos más que al cierre de noviembre.",
-    "El euro cotizó en $21.2379 pesos. Son 0.2781 pesos menos que al cierre de noviembre.",
+    "Estos son los indicadores de Banco de México al 30/12/2026.",
+    "El dólar FIX se ubicó en $20.0067 pesos. Son 0.2799 pesos más que al cierre de noviembre.",
+    "El euro cotizó en $21.2191 pesos. Son 0.2969 pesos menos que al cierre de noviembre.",
     "La tasa objetivo está en 6.25 %; CETES a 28 días en 6.50 % y la TIIE a 91 días en 6.64 %.",
     "Resumen del día. Fuente: Banxico, Sistema de Información Económica."
   ],
   "origen_subtitulos": "plantilla",
   "fuente": "Fuente: Banco de México, SIE (www.banxico.org.mx). Información de carácter informativo; no constituye recomendación de inversión.",
-  "generado": "2026-12-30T00:47:40Z"
+  "generado": "2026-12-31T00:29:52Z"
 }
